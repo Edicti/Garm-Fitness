@@ -1,0 +1,3 @@
+*** | [NOMBRE] sevas, [CLAVE] 123, [DNI] 40234110 |
+*** | [NOMBRE] seb, [CLAVE] 123, [DNI] 123 |
+*** | [NOMBRE] 1213, [CLAVE] 1231, [DNI] 1231 |

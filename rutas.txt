@@ -1,0 +1,15 @@
+*** | [NOMBRE] ruta| [DISTANCIA] 60| [TIEMPO] 517 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 52| [TIEMPO] 466 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 54| [TIEMPO] 328 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 52| [TIEMPO] 32 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 96| [TIEMPO] 547 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 65| [TIEMPO] 319 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 89| [TIEMPO] 367 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 86| [TIEMPO] 30 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 93| [TIEMPO] 84 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 68| [TIEMPO] 469 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 77| [TIEMPO] 504 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 60| [TIEMPO] 271 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 55| [TIEMPO] 529 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 52| [TIEMPO] 51 min.
+*** | [NOMBRE] ruta| [DISTANCIA] 50| [TIEMPO] 391 min.

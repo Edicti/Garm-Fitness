@@ -1,0 +1,30 @@
+
+*** | [NOMBRE] DalePana| [FECHA] 30/01/2020| [DISTANCIA] 14 km| [CALORIAS] 51 kcal| [TIEMPO] 14 min |
+
+*** | [NOMBRE] GYM| [FECHA] 15/12/2025| [DISTANCIA] 66 km| [CALORIAS] 30 kcal| [TIEMPO] 5 min |
+
+*** | [NOMBRE] PonteFuerte| [FECHA] 15/12/2025| [DISTANCIA] 16 km| [CALORIAS] 74 kcal| [TIEMPO] 20 min |
+
+*** | [NOMBRE] BURN| [FECHA] 15/12/2025| [DISTANCIA] 75 km| [CALORIAS] 12 kcal| [TIEMPO] 10 min |
+
+*** | [NOMBRE] COME/OUT| [FECHA] 15/12/2025| [DISTANCIA] 13 km| [CALORIAS] 65 kcal| [TIEMPO] 23 min |
+
+*** | [NOMBRE] King| [FECHA] 30/01/2020| [DISTANCIA] 69 km| [CALORIAS] 75 kcal| [TIEMPO] 11 min |
+
+*** | [NOMBRE] ConTODO| [FECHA] 11/11/2026| [DISTANCIA] 62 km| [CALORIAS] 23 kcal| [TIEMPO] 11 min |
+
+*** | [NOMBRE] Bailar| [FECHA] 01/08/2017| [DISTANCIA] 23 km| [CALORIAS] 4 kcal| [TIEMPO] 1 min |
+
+*** | [NOMBRE] BASKET| [FECHA] 15/12/2025| [DISTANCIA] 30 km| [CALORIAS] 78 kcal| [TIEMPO] 14 min |
+
+*** | [NOMBRE] Enfocado| [FECHA] 15/12/2025| [DISTANCIA] 82 km| [CALORIAS] 65 kcal| [TIEMPO] 15 min |
+
+*** | [NOMBRE] VENUS| [FECHA] 30/01/2020| [DISTANCIA] 17 km| [CALORIAS] 45 kcal| [TIEMPO] 3 min |
+
+*** | [NOMBRE] VENUS| [FECHA] 15/12/2025| [DISTANCIA] 40 km| [CALORIAS] 4 kcal| [TIEMPO] 14 min |
+
+*** | [NOMBRE] THE-END-OF-TIME| [FECHA] 01/08/2017| [DISTANCIA] 24 km| [CALORIAS] 3 kcal| [TIEMPO] 0 min |
+
+*** | [NOMBRE] King| [FECHA] 15/12/2025| [DISTANCIA] 59 km| [CALORIAS] 94 kcal| [TIEMPO] 0 min |
+
+*** | [NOMBRE] Patinar| [FECHA] 08/09/2010| [DISTANCIA] 85 km| [CALORIAS] 69 kcal| [TIEMPO] 20 min |
